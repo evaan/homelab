@@ -135,7 +135,7 @@
       ];
     };
     "/mnt/arceuus/Cache" = {
-      device = "192.168.7.3:/mnt/arceuus/Data/Cache";
+      device = "192.168.7.3:/mnt/ix-applications/Cache";
       fsType = "nfs";
       options = [
         "rw"
