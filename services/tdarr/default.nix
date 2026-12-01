@@ -27,7 +27,7 @@
       "tdarr-node-logs:/app/logs"
       "/mnt/arceuus/TV Shows:/mnt/arceuus/TV Shows"
       "/mnt/arceuus/Movies:/mnt/arceuus/Movies"
-      "/mnt/arceuus/Cache:/mnt/arceuus/Cache"
+      "/mnt/arceuus/Cache:/cache"
     ];
   };
 }
