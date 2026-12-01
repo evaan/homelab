@@ -108,7 +108,7 @@
       device = "192.168.7.3:/mnt/arceuus/Data/Movies";
       fsType = "nfs";
       options = [
-        "ro"
+        "rw"
         "_netdev"
         "x-systemd.automount"
         "nofail"
@@ -118,7 +118,7 @@
       device = "192.168.7.3:/mnt/arceuus/Data/TV Shows";
       fsType = "nfs";
       options = [
-        "ro"
+        "rw"
         "_netdev"
         "x-systemd.automount"
         "nofail"
@@ -129,6 +129,16 @@
       fsType = "nfs";
       options = [
         "ro"
+        "_netdev"
+        "x-systemd.automount"
+        "nofail"
+      ];
+    };
+    "/mnt/arceuus/Cache" = {
+      device = "192.168.7.3:/mnt/arceuus/Cache";
+      fsType = "nfs";
+      options = [
+        "rw"
         "_netdev"
         "x-systemd.automount"
         "nofail"
