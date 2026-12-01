@@ -3,7 +3,7 @@
 let
   backendAddress = "192.168.7.2";
   caddyAddress = "192.168.7.4";
-  ports = [ 2022 3000 5005 8000 8080 8081 8082 8181 8281 8381 ];
+  ports = [ 2022 3000 5005 8000 8080 8081 8181 8281 8381 ];
   portList = lib.concatMapStringsSep "," toString ports;
   iptables = "${config.networking.firewall.package}/bin/iptables";
 
