@@ -7,7 +7,6 @@
     stateDir = "/var/lib/pelican-panel";
     secretEnvironmentFile = "/var/lib/secrets/pelican-panel.env";
 
-    # HTTPS terminates on cerberus; this Caddy instance only serves PHP.
     port = 8081;
     caddy.domain = "http://:8081";
     openFirewall = false;
@@ -88,7 +87,6 @@
     pelican-wings = {
       wants = [ "network-online.target" ];
       after = [ "network-online.target" ];
-      # Enrollment credentials come from the panel after its first boot.
       unitConfig.ConditionPathExists = "/var/lib/secrets/pelican-wings.yml";
       serviceConfig.UMask = "0077";
     };

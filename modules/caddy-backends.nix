@@ -37,7 +37,6 @@ in
 
   networking.firewall = {
     extraCommands = ''
-      # Also protect any non-Docker backends, while preserving local access.
       ${iptables} -w -I nixos-fw 1 ! -i lo ! -s ${caddyAddress} \
         -d ${backendAddress} -p tcp -m multiport --dports ${portList} -j nixos-fw-refuse
       ${iptables} -w -A nixos-fw -s ${caddyAddress} -d ${backendAddress} \

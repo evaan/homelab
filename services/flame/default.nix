@@ -9,7 +9,6 @@
     };
     volumes = [
       "flame-data:/app/data"
-      # This release loads /run/secrets/password as the PASSWORD environment value.
       "/var/lib/secrets/flame-password:/run/secrets/password:ro"
     ];
     ports = [ "192.168.7.2:5005:5005" ];

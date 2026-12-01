@@ -33,12 +33,9 @@ in
       "${webhostConfig}:/app/config.yaml:ro"
       "/var/lib/secrets/archipelago.yaml:/run/secrets/archipelago.yaml:ro"
     ];
-    # Room servers select ports dynamically; use the host firewall for access control.
     extraOptions = [ "--network=host" ];
   };
 
-  # The web UI is restricted to cerberus by modules/caddy-backends.nix.
-  # Game clients connect directly to sotetseg, not through the HTTPS proxy.
   networking.firewall.extraCommands = lib.concatMapStringsSep "\n" (network: ''
     ${iptables} -w -A nixos-fw -s ${network} -d 192.168.7.2 \
       -p tcp --dport 38281:38300 -j nixos-fw-accept

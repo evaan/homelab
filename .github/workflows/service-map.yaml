@@ -38,7 +38,6 @@ jobs:
           from pathlib import Path
           from xml.etree import ElementTree as ET
 
-          # Discover conventional direct service imports, without evaluating Nix.
           SERVICE_IMPORT = re.compile(
               r"^[ \t]*\.\./\.\./services/([\w-]+)(?:/default\.nix|/)?[ \t]*(?:#.*)?$",
               re.MULTILINE,

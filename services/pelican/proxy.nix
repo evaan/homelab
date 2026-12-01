@@ -1,8 +1,6 @@
 { config, pkgs, ... }:
 
 {
-  # The node hostname resolves to cerberus for HTTPS. Forward SFTP as well,
-  # so the panel's advertised node hostname works for SFTP clients.
   systemd.sockets.pelican-sftp = {
     description = "Pelican Wings SFTP proxy socket";
     wantedBy = [ "sockets.target" ];
@@ -25,7 +23,6 @@
     };
   };
 
-  # Match the private HTTPS sites: LAN and Tailscale only.
   networking.firewall.extraCommands = ''
     ${config.networking.firewall.package}/bin/iptables -w -A nixos-fw \
       -s 192.168.7.0/24 -d 192.168.7.4 -p tcp --dport 2022 -j nixos-fw-accept

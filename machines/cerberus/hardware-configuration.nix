@@ -1,4 +1,3 @@
-# Hardware configuration transcribed from Cerberus's nixos-generate-config output.
 { config, lib, modulesPath, ... }:
 
 {
