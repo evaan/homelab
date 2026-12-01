@@ -8,6 +8,7 @@
     ../../services/adguardhome
     ../../services/caddy
     ../../services/cloudflare-ddns
+    ../../services/pelican/proxy.nix
     ../../services/tailscale
     ../../services/vigil
   ];

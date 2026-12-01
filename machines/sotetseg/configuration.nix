@@ -7,6 +7,7 @@
     ../../modules/caddy-backends.nix
     ../../modules/containers.nix
     ../../services/grafana
+    ../../services/pelican
     ../../services/plex
     ../../services/postgres
     ../../services/redis
