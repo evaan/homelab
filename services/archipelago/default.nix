@@ -19,7 +19,7 @@ let
 in
 {
   virtualisation.oci-containers.containers.archipelago = {
-    image = "ghcr.io/archipelagomw/archipelago:0.6.8";
+    image = "ghcr.io/archipelagomw/archipelago:latest";
     labels."dev.vigil.enable" = "true";
     environment = {
       SKIP_REQUIREMENTS_UPDATE = "true";

@@ -2,7 +2,7 @@
 
 {
   virtualisation.oci-containers.containers.postgres = {
-    image = "postgres:17";
+    image = "postgres:19";
     labels."dev.vigil.enable" = "true";
     environment = {
       POSTGRES_USER = "postgres";

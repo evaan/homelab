@@ -2,7 +2,7 @@
 
 {
   virtualisation.oci-containers.containers.flame = {
-    image = "pawelmalak/flame:2.3.1";
+    image = "pawelmalak/flame:latest";
     labels."dev.vigil.enable" = "true";
     environment = {
       TZ = config.time.timeZone;

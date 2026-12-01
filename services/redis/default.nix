@@ -2,7 +2,7 @@
 
 {
   virtualisation.oci-containers.containers.redis = {
-    image = "redis:8";
+    image = "redis:latest";
     labels."dev.vigil.enable" = "true";
     cmd = [
       "redis-server"
