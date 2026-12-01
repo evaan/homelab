@@ -12,6 +12,7 @@
     ../../services/plex
     ../../services/postgres
     ../../services/redis
+    ../../services/tdarr
     ../../services/vaultwarden
     ../../services/vigil
   ];

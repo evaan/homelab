@@ -18,6 +18,7 @@ let
     "sabnzbd.home.evaan.dev" = "reverse_proxy http://192.168.7.3:30055";
     "sonarr.home.evaan.dev" = "reverse_proxy http://192.168.7.3:8989";
     "syncthing.home.evaan.dev" = "reverse_proxy http://192.168.7.3:20910";
+    "tdarr.home.evaan.dev" = "reverse_proxy http://192.168.7.3:30088";
   };
 
   publicSites = {
