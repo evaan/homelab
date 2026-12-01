@@ -6,6 +6,8 @@
     ../../modules/auto-upgrade.nix
     ../../modules/caddy-backends.nix
     ../../modules/containers.nix
+    ../../services/archipelago
+    ../../services/flame
     ../../services/grafana
     ../../services/pelican
     ../../services/plex

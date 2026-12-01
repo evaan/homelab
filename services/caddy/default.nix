@@ -2,7 +2,9 @@
 
 let
   privateSites = {
-    "home.evaan.dev" = "reverse_proxy 192.168.7.2:3000";
+    "home.evaan.dev" = "reverse_proxy 192.168.7.2:5005";
+    "grafana.home.evaan.dev" = "reverse_proxy 192.168.7.2:3000";
+    "archipelago.home.evaan.dev" = "reverse_proxy 192.168.7.2:8082";
     "adguard.home.evaan.dev" = "reverse_proxy 127.0.0.1:3000";
     "vaultwarden.home.evaan.dev" = "reverse_proxy 192.168.7.2:8000";
     "pelican.home.evaan.dev" = "reverse_proxy http://192.168.7.2:8081";

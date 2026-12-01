@@ -16,7 +16,7 @@ pkgs.writeShellApplication {
     workdir="$(mktemp -d)"
     trap 'rm -rf -- "$workdir"' EXIT
 
-    flake_source="$(nix flake metadata --refresh --no-update-lock-file --json github:evaan/homelab | jq -er '.path')"
+    flake_source="$(nix flake prefetch --refresh --json github:evaan/homelab | jq -er '.storePath')"
     cp -R "$flake_source/." "$workdir"
     chmod -R u+w "$workdir"
 
