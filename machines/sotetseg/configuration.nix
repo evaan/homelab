@@ -86,6 +86,7 @@
 
   environment.systemPackages = [
     pkgs.intel-gpu-tools
+    pkgs.lm_sensors
     (pkgs.writeShellScriptBin "sotetseg" ''
       exec /run/wrappers/bin/sudo ${import ../../modules/rebuild-script.nix {
         inherit pkgs;
