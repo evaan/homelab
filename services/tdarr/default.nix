@@ -8,7 +8,7 @@
   ];
 
   virtualisation.oci-containers.containers.tdarr-node = {
-    image = "ghcr.io/haveagitgat/tdarr_node:latest";
+    image = "ghcr.io/haveagitgat/tdarr_node:3.10.00";
     labels."dev.vigil.enable" = "true";
     environment = {
       PUID = "1000";
