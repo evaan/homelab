@@ -7,6 +7,7 @@
     domains = [
       "claretformun.com"
       "app.memorialmedtech.ca"
+      "inventory.evaan.dev"
     ];
     provider.ipv6 = "none";
     proxied = "true";
